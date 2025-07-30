@@ -34,3 +34,10 @@ make bacon -j$(nproc --all)
 ```
 **You Must Waiting The Builds Until Complete**
 
+### Upload Your Build (IF SUCCESS)
+```bash
+a=$(find out/ -name "*selene*.zip")
+curl -s -F "file=@${a}" https://temp.sh/upload
+```
+**You Will Find Links after completed upload**
+
